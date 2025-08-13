@@ -1,0 +1,5 @@
+<div class="tasklist-card">
+    <h2>Task List</h2>
+    <app-tasklist [tasks]="taskService.tasks" (remove)="onRemove($event)">
+    </app-tasklist>
+</div>

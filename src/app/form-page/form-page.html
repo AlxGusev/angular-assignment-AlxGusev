@@ -1,0 +1,8 @@
+<div class="tasklist-card">
+    <h2>Add Task</h2>
+
+    <form [formGroup]="taskForm" (ngSubmit)="onSubmit()" class="add-task">
+        <input formControlName="title" placeholder="New Task..." />
+        <button type="submit" [disabled]="taskForm.invalid">Add</button>
+    </form>
+</div>

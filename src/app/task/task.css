@@ -1,0 +1,38 @@
+.task {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 12px;
+    min-height: 48px;
+    width: 100%;
+    border-bottom: 1.5px solid #ececec;
+}
+
+.task-id {
+    margin-right: 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.task-title {
+    flex: 1;
+    margin-right: 12px;
+    word-break: break-word;
+}
+
+button {
+    background: #ff5555;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 14px;
+    font-size: 0.97rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.17s, box-shadow 0.17s;
+    box-shadow: 0 2px 4px rgba(255, 85, 85, 0.09);
+}
+
+button:hover {
+    background: #d92e2e;
+}
